@@ -1,0 +1,108 @@
+import { Product } from './models';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 1,
+    slug: 'aurora-desk-lamp',
+    name: 'Aurora Desk Lamp',
+    category: 'Lighting',
+    description:
+      'A dimmable desk lamp with a soft ambient glow and touch controls.',
+    price: 79,
+    rating: 4.8,
+    badge: 'Bestseller',
+    icon: '◐',
+    accent: 'linear-gradient(135deg,#f4d7ff,#c7d2fe)',
+  },
+  {
+    id: 2,
+    slug: 'drift-wireless-speaker',
+    name: 'Drift Wireless Speaker',
+    category: 'Audio',
+    description:
+      'Compact wireless audio with balanced sound and twelve-hour battery life.',
+    price: 119,
+    rating: 4.7,
+    badge: 'New',
+    icon: '◉',
+    accent: 'linear-gradient(135deg,#d1fae5,#99f6e4)',
+  },
+  {
+    id: 3,
+    slug: 'cloud-knit-throw',
+    name: 'Cloud Knit Throw',
+    category: 'Home',
+    description:
+      'A soft textured throw designed for quiet evenings and modern interiors.',
+    price: 64,
+    rating: 4.9,
+    badge: 'Popular',
+    icon: '≈',
+    accent: 'linear-gradient(135deg,#fde68a,#fed7aa)',
+  },
+  {
+    id: 4,
+    slug: 'orbit-travel-mug',
+    name: 'Orbit Travel Mug',
+    category: 'Lifestyle',
+    description:
+      'Double-wall insulated mug with a leak-resistant lid and clean silhouette.',
+    price: 38,
+    rating: 4.6,
+    badge: 'Everyday',
+    icon: '○',
+    accent: 'linear-gradient(135deg,#dbeafe,#bfdbfe)',
+  },
+  {
+    id: 5,
+    slug: 'halo-wireless-charger',
+    name: 'Halo Wireless Charger',
+    category: 'Technology',
+    description:
+      'Minimal fast-charging pad with a non-slip surface and status indicator.',
+    price: 49,
+    rating: 4.5,
+    badge: 'Smart pick',
+    icon: '⌁',
+    accent: 'linear-gradient(135deg,#ede9fe,#ddd6fe)',
+  },
+  {
+    id: 6,
+    slug: 'studio-notebook-set',
+    name: 'Studio Notebook Set',
+    category: 'Stationery',
+    description:
+      'Three premium notebooks for planning, sketching, and daily notes.',
+    price: 29,
+    rating: 4.8,
+    badge: 'Bundle',
+    icon: '▤',
+    accent: 'linear-gradient(135deg,#fecdd3,#fbcfe8)',
+  },
+  {
+    id: 7,
+    slug: 'lumen-table-clock',
+    name: 'Lumen Table Clock',
+    category: 'Home',
+    description:
+      'A quiet digital clock with adjustable brightness and temperature display.',
+    price: 56,
+    rating: 4.4,
+    badge: 'Minimal',
+    icon: '◷',
+    accent: 'linear-gradient(135deg,#cffafe,#bae6fd)',
+  },
+  {
+    id: 8,
+    slug: 'terra-planter-pair',
+    name: 'Terra Planter Pair',
+    category: 'Decor',
+    description:
+      'Two matte ceramic planters made for compact indoor plants and herbs.',
+    price: 44,
+    rating: 4.7,
+    badge: 'Set of 2',
+    icon: '♧',
+    accent: 'linear-gradient(135deg,#dcfce7,#bbf7d0)',
+  },
+];
